@@ -66,7 +66,7 @@ cd backend
 ```
 
 ---
-### < Build SigmaFM >
+## Build SigmaFM 
 Piyush Kadam | 
 Tejas Ingle | 
 Chaitanya Gadhave
