@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: sigmafm-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: SIGMAFM_SECRET
+        generateValue: true
+    # Note: On a paid Render plan, uncomment below to persist SQLite & MP3 cache across restarts:
+    # disk:
+    #   name: sigmafm-storage
+    #   mountPath: /app/data
+    #   sizeGB: 2
