@@ -66,8 +66,7 @@ cd backend
 ```
 
 ---
-
-## Deployment (Render Backend + Vercel Frontend)
-
-1. **Backend (Render Docker):** Deploy from `render.yaml` (`backend/Dockerfile`). `SIGMAFM_SECRET` is auto-generated. Set `SIGMAFM_ALLOWED_ORIGINS` to your Vercel URL.
-2. **Frontend (Vercel):** Import repo with **Root Directory** = `frontend`, Build Command = `npm run build`, Output Directory = `dist`, and set `VITE_API_BASE_URL` to your Render backend URL.
+### Build SigmaFM 
+Piyush Kadam
+Tejas Ingle
+Chaitanya Gadhave
