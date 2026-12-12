@@ -67,6 +67,6 @@ cd backend
 
 ---
 ### < Build SigmaFM >
-Piyush Kadam ||  
-Tejas Ingle || 
+Piyush Kadam | 
+Tejas Ingle | 
 Chaitanya Gadhave
